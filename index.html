@@ -6,191 +6,90 @@
 <title>Clear Ledger (맑은장부)</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231E5146'/%3E%3Crect x='11' y='5' width='10' height='22' fill='%23FDFDFB'/%3E%3C/svg%3E">
 <meta name="description" content="Clear Ledger (맑은장부) is a volunteer nonprofit in Seoul, South Korea, that protects people from cryptocurrency crime. 맑은장부는 코인 범죄에서 시민을 지키는 비영리 단체입니다.">
-<script>
-(function(){var d=document.documentElement,m=location.search.match(/[?&]lang=(en|ko)/),s=null;try{s=localStorage.getItem('lang')}catch(e){}
-var l=m?m[1]:s||(/^ko/i.test(navigator.language||'')?'ko':'en');d.lang=l;d.setAttribute('data-l',l)})();
-</script>
+<meta property="og:title" content="Clear Ledger (맑은장부)">
+<meta property="og:description" content="Clear Ledger (맑은장부) is a volunteer nonprofit in Seoul, South Korea, that protects people from cryptocurrency crime. 맑은장부는 코인 범죄에서 시민을 지키는 비영리 단체입니다.">
+<script>(function(){var d=document.documentElement,m=location.search.match(/[?&]lang=(en|ko)/),s=null;try{s=localStorage.getItem('lang')}catch(e){}var l=m?m[1]:s||(/^ko/i.test(navigator.language||'')?'ko':'en');if(m)try{localStorage.setItem('lang',l)}catch(e){}d.lang=l;d.setAttribute('data-l',l)})();</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/gowun-batang@6.0.1/700.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-<style>
-:root{--wall:#1E5146;--wall-deep:#143A32;--board:#FDFDFB;--ink:#1B2A26;--soft:#51625C;--line:#CBD8D2;--mist:#E8F0EC;--serif:"Gowun Batang","Nanum Myeongjo","Noto Serif KR",serif;--sans:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-[data-l=en] .ko,[data-l=ko] .en{display:none!important}
-body{margin:0;color:var(--ink);background:#fff;font:400 17px/1.75 var(--sans);overflow-wrap:break-word}
-.ko{word-break:keep-all}
-a{color:inherit}
-:focus-visible{outline:3px solid #E0A100;outline-offset:3px}
-.wrap{width:min(1080px,100% - 44px);margin-inline:auto}
-.top{border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding:12px 0}
-.top b{font:700 19px/1.4 var(--serif);margin-right:auto}
-.top nav{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:16px}
-.top nav a{text-decoration:none;padding:6px 0}
-.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
-.top button{font:600 15px/1.4 var(--sans);color:var(--wall-deep);background:none;border:1px solid var(--wall);border-radius:4px;padding:6px 14px;cursor:pointer}
-.top button:hover{background:var(--mist)}
-.hero{background:var(--wall);color:#fff;padding:clamp(36px,7vw,92px) 0 clamp(44px,8vw,104px)}
-.hero .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,7vw,96px);align-items:start}
-.hero .plate{writing-mode:vertical-rl;max-width:none;text-orientation:upright;margin:0;background:var(--board);color:var(--ink);font:700 clamp(27px,4.2vw,46px)/1 var(--serif);letter-spacing:.14em;padding:.95em .5em .8em;min-height:clamp(330px,42vw,470px);display:flex;align-items:center;justify-content:center;box-shadow:7px 9px 0 var(--wall-deep)}
-.hero h1{font:700 clamp(27px,4.7vw,50px)/1.42 var(--serif);margin:0 0 .75em;letter-spacing:-.01em;text-wrap:balance}
-.hero p{margin:0 0 1.8em;max-width:36em;color:#DCE9E4}
-.act{display:flex;flex-wrap:wrap;gap:12px}
-.act a{text-decoration:none;padding:11px 20px;border:1px solid #fff;border-radius:4px;font-weight:600;line-height:1.4}
-.act a:first-child{background:#fff;color:var(--wall-deep)}
-.act a:hover{text-decoration:underline;text-underline-offset:4px}
-section{padding:clamp(52px,8vw,96px) 0 0}
-h2{font:700 clamp(25px,3.4vw,36px)/1.4 var(--serif);margin:0 0 .7em;text-wrap:balance}
-.lead{max-width:38em;margin:0 0 1.6em;color:var(--soft)}
-.checks{margin:0;padding:0;list-style:none;counter-reset:c;border-top:2px solid var(--ink)}
-.checks li{counter-increment:c;display:grid;grid-template-columns:2.4em minmax(0,1fr);padding:22px 0;border-bottom:1px solid var(--line)}
-.checks li::before{content:counter(c);font:700 24px/1.4 var(--serif);color:var(--wall);grid-row:span 2}
-.checks h3{font:700 21px/1.5 var(--serif);margin:0 0 .25em}
-.checks p{margin:0;max-width:40em;grid-column:2}
-.works{margin:0;border-top:2px solid var(--ink)}
-.works div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:6px 40px;padding:24px 0;border-bottom:1px solid var(--line)}
-.works dt{font:700 21px/1.5 var(--serif)}
-.works dd{margin:0}
-.facts{width:100%;border-collapse:collapse;border-top:2px solid var(--ink)}
-.facts th,.facts td{text-align:left;vertical-align:top;padding:13px 0;border-bottom:1px solid var(--line);font-weight:400}
-.facts th{width:11em;padding-right:20px;color:var(--soft)}
-.facts td{font-variant-numeric:tabular-nums}
-.mail{font:700 clamp(20px,2.8vw,29px)/1.5 var(--serif);margin:0 0 .6em;overflow-wrap:anywhere}
-footer{margin-top:clamp(60px,9vw,112px);background:var(--mist);padding:34px 0 48px;font-size:15.5px;color:var(--soft)}
-footer p{margin:0 0 6px;max-width:46em}
-@media (max-width:760px){.top nav{order:3;width:100%}}
-@media (max-width:640px){body{font-size:16.5px}.works div{grid-template-columns:minmax(0,1fr)}.facts th{width:7.4em;padding-right:12px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top"><div class="wrap">
-<b><span class="en">Clear Ledger</span><span class="ko">맑은장부</span></b>
-<nav class="en" aria-label="Sections"><a href="#guide">Guide</a><a href="#work">Our work</a><a href="#rules">How we are run</a><a href="#registry">Registration</a><a href="#contact">Contact</a></nav>
-<nav class="ko" aria-label="차례"><a href="#guide-ko">시민 안내</a><a href="#work-ko">하는 일</a><a href="#rules-ko">운영 원칙</a><a href="#registry-ko">등록 정보</a><a href="#contact-ko">연락처</a></nav>
+<b><a href="index.html"><span class="en">Clear Ledger</span><span class="ko">맑은장부</span></a></b>
+<nav class="en" aria-label="Sections"><a href="#notes">Field notes</a><a href="#guide">Guide</a><a href="#work">Our work</a><a href="#rules">How we are run</a><a href="#registry">Registration</a><a href="#contact">Contact</a></nav>
+<nav class="ko" aria-label="차례"><a href="#notes-ko">조사 노트</a><a href="#guide-ko">시민 안내</a><a href="#work-ko">하는 일</a><a href="#rules-ko">운영 원칙</a><a href="#registry-ko">등록 정보</a><a href="#contact-ko">연락처</a></nav>
 <button type="button" id="lang"><span class="en" lang="ko">한국어</span><span class="ko" lang="en">English</span></button>
 </div></header>
-
+<svg class="defs" aria-hidden="true"><symbol id="p-lookalike" viewBox="0 0 480 320"><rect width="480" height="320" fill="#1E5146"/><path d="M35.5 126V194" stroke="#FDFDFB" stroke-opacity=".45" stroke-width="2"/><path d="M70.5 126V194" stroke="#FDFDFB" stroke-opacity=".45" stroke-width="2"/><path d="M105.5 126V194" stroke="#FDFDFB" stroke-opacity=".45" stroke-width="2"/><path d="M140.5 126V194" stroke="#FDFDFB" stroke-opacity=".45" stroke-width="2"/><path d="M339.5 126V194" stroke="#FDFDFB" stroke-opacity=".45" stroke-width="2"/><path d="M374.5 126V194" stroke="#FDFDFB" stroke-opacity=".45" stroke-width="2"/><path d="M409.5 126V194" stroke="#FDFDFB" stroke-opacity=".45" stroke-width="2"/><path d="M444.5 126V194" stroke="#FDFDFB" stroke-opacity=".45" stroke-width="2"/><rect x="20.5" y="84" width="30" height="40" fill="#FDFDFB"/><text x="35.5" y="112" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">T</text><rect x="55.5" y="84" width="30" height="40" fill="#FDFDFB"/><text x="70.5" y="112" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">7</text><rect x="90.5" y="84" width="30" height="40" fill="#FDFDFB"/><text x="105.5" y="112" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">K</text><rect x="125.5" y="84" width="30" height="40" fill="#FDFDFB"/><text x="140.5" y="112" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">q</text><rect x="172.5" y="84" width="30" height="40" fill="#FDFDFB"/><text x="187.5" y="112" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">M</text><rect x="207.5" y="84" width="30" height="40" fill="#FDFDFB"/><text x="222.5" y="112" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">4</text><rect x="242.5" y="84" width="30" height="40" fill="#FDFDFB"/><text x="257.5" y="112" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">x</text><rect x="277.5" y="84" width="30" height="40" fill="#FDFDFB"/><text x="292.5" y="112" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">B</text><rect x="324.5" y="84" width="30" height="40" fill="#FDFDFB"/><text x="339.5" y="112" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">9</text><rect x="359.5" y="84" width="30" height="40" fill="#FDFDFB"/><text x="374.5" y="112" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">f</text><rect x="394.5" y="84" width="30" height="40" fill="#FDFDFB"/><text x="409.5" y="112" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">R</text><rect x="429.5" y="84" width="30" height="40" fill="#FDFDFB"/><text x="444.5" y="112" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">w</text><rect x="20.5" y="196" width="30" height="40" fill="#FDFDFB"/><text x="35.5" y="224" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">T</text><rect x="55.5" y="196" width="30" height="40" fill="#FDFDFB"/><text x="70.5" y="224" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">7</text><rect x="90.5" y="196" width="30" height="40" fill="#FDFDFB"/><text x="105.5" y="224" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">K</text><rect x="125.5" y="196" width="30" height="40" fill="#FDFDFB"/><text x="140.5" y="224" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">q</text><rect x="172.5" y="196" width="30" height="40" fill="#BF3B2B"/><text x="187.5" y="224" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#FDFDFB">z</text><rect x="207.5" y="196" width="30" height="40" fill="#BF3B2B"/><text x="222.5" y="224" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#FDFDFB">P</text><rect x="242.5" y="196" width="30" height="40" fill="#BF3B2B"/><text x="257.5" y="224" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#FDFDFB">8</text><rect x="277.5" y="196" width="30" height="40" fill="#BF3B2B"/><text x="292.5" y="224" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#FDFDFB">H</text><rect x="324.5" y="196" width="30" height="40" fill="#FDFDFB"/><text x="339.5" y="224" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">9</text><rect x="359.5" y="196" width="30" height="40" fill="#FDFDFB"/><text x="374.5" y="224" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">f</text><rect x="394.5" y="196" width="30" height="40" fill="#FDFDFB"/><text x="409.5" y="224" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">R</text><rect x="429.5" y="196" width="30" height="40" fill="#FDFDFB"/><text x="444.5" y="224" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">w</text></symbol><symbol id="p-frozen" viewBox="0 0 480 320"><rect width="480" height="320" fill="#E8F0EC"/><path d="M48 262H432" stroke="#1B2A26" stroke-width="2"/><rect x="66" y="253" width="66" height="9" fill="#1E5146"/><text x="99" y="243" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">216</text><text x="99" y="288" text-anchor="middle" font-size="17" fill="#51625C" font-family="Pretendard Variable,sans-serif">2023</text><rect x="158" y="210" width="66" height="52" fill="#1E5146"/><text x="191" y="200" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">1,225</text><text x="191" y="288" text-anchor="middle" font-size="17" fill="#51625C" font-family="Pretendard Variable,sans-serif">2024</text><rect x="250" y="112" width="66" height="150" fill="#1E5146"/><text x="283" y="102" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">3,504</text><text x="283" y="288" text-anchor="middle" font-size="17" fill="#51625C" font-family="Pretendard Variable,sans-serif">2025</text><rect x="342" y="72" width="66" height="190" fill="#1E5146"/><text x="375" y="62" text-anchor="middle" font-size="22" font-family="Gowun Batang,serif" font-weight="700" fill="#1B2A26">4,443</text><text x="375" y="288" text-anchor="middle" font-size="17" fill="#51625C" font-family="Pretendard Variable,sans-serif">2026</text><path d="M366 134v66M384 134v66" stroke="#FDFDFB" stroke-width="9"/></symbol><symbol id="p-road" viewBox="0 0 480 320"><rect width="480" height="320" fill="#143A32"/><path d="M250 22V298" stroke="#CBD8D2" stroke-opacity=".6" stroke-width="2" stroke-dasharray="7 8"/><path d="M104 160C150 160 160 46 206 46H250" fill="none" stroke="#FDFDFB" stroke-width="3.5"/><path d="M250 46H292C338 46 346 160 392 160" fill="none" stroke="#8FC1AE" stroke-width="3.5"/><circle cx="250" cy="46" r="5.5" fill="#143A32" stroke="#FDFDFB" stroke-width="2.5"/><path d="M104 160C150 160 160 84 206 84H250" fill="none" stroke="#FDFDFB" stroke-width="3.5"/><path d="M250 84H292C338 84 346 160 392 160" fill="none" stroke="#8FC1AE" stroke-width="3.5"/><circle cx="250" cy="84" r="5.5" fill="#143A32" stroke="#FDFDFB" stroke-width="2.5"/><path d="M104 160C150 160 160 122 206 122H250" fill="none" stroke="#FDFDFB" stroke-width="3.5"/><path d="M250 122H292C338 122 346 160 392 160" fill="none" stroke="#8FC1AE" stroke-width="3.5"/><circle cx="250" cy="122" r="5.5" fill="#143A32" stroke="#FDFDFB" stroke-width="2.5"/><path d="M104 160C150 160 160 160 206 160H250" fill="none" stroke="#FDFDFB" stroke-width="3.5"/><path d="M250 160H292C338 160 346 160 392 160" fill="none" stroke="#8FC1AE" stroke-width="3.5"/><circle cx="250" cy="160" r="5.5" fill="#143A32" stroke="#FDFDFB" stroke-width="2.5"/><path d="M104 160C150 160 160 198 206 198H250" fill="none" stroke="#FDFDFB" stroke-width="3.5"/><path d="M250 198H292C338 198 346 160 392 160" fill="none" stroke="#8FC1AE" stroke-width="3.5"/><circle cx="250" cy="198" r="5.5" fill="#143A32" stroke="#FDFDFB" stroke-width="2.5"/><path d="M104 160C150 160 160 236 206 236H250" fill="none" stroke="#FDFDFB" stroke-width="3.5"/><path d="M250 236H292C338 236 346 160 392 160" fill="none" stroke="#8FC1AE" stroke-width="3.5"/><circle cx="250" cy="236" r="5.5" fill="#143A32" stroke="#FDFDFB" stroke-width="2.5"/><path d="M104 160C150 160 160 274 206 274H250" fill="none" stroke="#FDFDFB" stroke-width="3.5"/><path d="M250 274H292C338 274 346 160 392 160" fill="none" stroke="#8FC1AE" stroke-width="3.5"/><circle cx="250" cy="274" r="5.5" fill="#143A32" stroke="#FDFDFB" stroke-width="2.5"/><path d="M0 160H56" stroke="#BF3B2B" stroke-width="13"/><path d="M56 160H106" stroke="#FDFDFB" stroke-width="13"/><path d="M390 160H480" stroke="#8FC1AE" stroke-width="13"/></symbol><symbol id="p-exchange" viewBox="0 0 480 320"><rect width="480" height="320" fill="#E8F0EC"/><rect x="168" y="22" width="144" height="276" rx="16" fill="#FDFDFB" stroke="#1B2A26" stroke-width="3"/><path d="M168 54H312M168 262H312" stroke="#1B2A26" stroke-width="2"/><path d="M222 38h36" stroke="#1B2A26" stroke-width="4" stroke-linecap="round"/><circle cx="240" cy="280" r="7" fill="none" stroke="#1B2A26" stroke-width="2.5"/><path d="M184 166H296" stroke="#CBD8D2" stroke-width="2"/><path d="M184 134H296" stroke="#CBD8D2" stroke-width="2"/><path d="M184 102H296" stroke="#CBD8D2" stroke-width="2"/><path d="M184 164L206 148 224 154 246 124 262 130 292 82" fill="none" stroke="#1E5146" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M276 80l17 1 1 17" fill="none" stroke="#1E5146" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M224 206v-10a16 16 0 0 1 32 0v10" fill="none" stroke="#BF3B2B" stroke-width="7"/><rect x="214" y="204" width="52" height="40" fill="#BF3B2B"/><path d="M240 216v15" stroke="#FDFDFB" stroke-width="7" stroke-linecap="round"/></symbol><symbol id="p-recovery" viewBox="0 0 480 320"><rect width="480" height="320" fill="#1E5146"/><path d="M0 268c30 -14 50 -14 80 0s50 14 80 0 50 -14 80 0 50 14 80 0 50 -14 80 0 50 14 80 0V320H0z" fill="#143A32"/><path d="M128 0V132" stroke="#FDFDFB" stroke-width="2.5"/><path d="M128 132v34a21 21 0 0 1 -42 0v-10m0 0l-7 12m7 -12l9 11" fill="none" stroke="#FDFDFB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="92" cy="206" r="17" fill="none" stroke="#FDFDFB" stroke-width="4"/><path d="M92 198v16" stroke="#FDFDFB" stroke-width="4"/><circle cx="318" cy="186" r="50" fill="none" stroke="#FDFDFB" stroke-width="27"/><circle cx="318" cy="186" r="50" fill="none" stroke="#BF3B2B" stroke-width="27" stroke-dasharray="39.3 39.3" stroke-dashoffset="19.6"/><path d="M336 0V96" stroke="#FDFDFB" stroke-width="2.5"/><path d="M336 96v42a22 22 0 0 1 -44 0v-10m0 0l-8 12m8 -12l9 11" fill="none" stroke="#FDFDFB" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="p-report" viewBox="0 0 480 320"><rect width="480" height="320" fill="#E8F0EC"/><rect x="128" y="30" width="224" height="262" fill="#FDFDFB" stroke="#1B2A26" stroke-width="2.5"/><rect x="146" y="50" width="188" height="30" fill="#CFE3DA"/><rect x="154" y="57" width="16" height="16" fill="#FDFDFB" stroke="#1E5146" stroke-width="2.5"/><path d="M157 65l4 5 8 -11" fill="none" stroke="#1E5146" stroke-width="3"/><path d="M182 65h146" stroke="#1B2A26" stroke-width="5" stroke-opacity="1"/><rect x="154" y="94" width="16" height="16" fill="#FDFDFB" stroke="#1E5146" stroke-width="2.5"/><path d="M157 102l4 5 8 -11" fill="none" stroke="#1E5146" stroke-width="3"/><path d="M182 102h128" stroke="#1B2A26" stroke-width="3" stroke-opacity="0.55"/><rect x="154" y="131" width="16" height="16" fill="#FDFDFB" stroke="#1E5146" stroke-width="2.5"/><path d="M157 139l4 5 8 -11" fill="none" stroke="#1E5146" stroke-width="3"/><path d="M182 139h142" stroke="#1B2A26" stroke-width="3" stroke-opacity="0.55"/><rect x="154" y="168" width="16" height="16" fill="#FDFDFB" stroke="#1E5146" stroke-width="2.5"/><path d="M157 176l4 5 8 -11" fill="none" stroke="#1E5146" stroke-width="3"/><path d="M182 176h100" stroke="#1B2A26" stroke-width="3" stroke-opacity="0.55"/><rect x="154" y="205" width="16" height="16" fill="#FDFDFB" stroke="#1E5146" stroke-width="2.5"/><path d="M157 213l4 5 8 -11" fill="none" stroke="#1E5146" stroke-width="3"/><path d="M182 213h134" stroke="#1B2A26" stroke-width="3" stroke-opacity="0.55"/><rect x="154" y="242" width="16" height="16" fill="#FDFDFB" stroke="#1E5146" stroke-width="2.5"/><path d="M157 250l4 5 8 -11" fill="none" stroke="#1E5146" stroke-width="3"/><path d="M182 250h88" stroke="#1B2A26" stroke-width="3" stroke-opacity="0.55"/><g transform="rotate(-10 334 252)"><circle cx="334" cy="252" r="36" fill="#E8F0EC" stroke="#1E5146" stroke-width="5"/><path d="M318 252l12 13 22 -27" fill="none" stroke="#1E5146" stroke-width="7"/></g></symbol></svg>
 <main class="en" lang="en">
-<div class="hero"><div class="wrap">
-<p class="plate" lang="ko"><span>맑은장부</span></p>
-<div>
-<h1>We protect people from cryptocurrency crime</h1>
-<p>Clear Ledger (맑은장부) is a volunteer nonprofit in Seoul, South Korea. We publish free safety guidance, study public records to see where stolen money goes, and report what we find to the authorities.</p>
-<div class="act"><a href="#guide">Read the guide</a><a href="#contact">Contact us</a></div>
-</div>
-</div></div>
+<div class="hero"><div class="wrap"><p class="plate" lang="ko"><span>맑은장부</span></p><div><h1>We protect people from cryptocurrency crime</h1><p>Clear Ledger (맑은장부) is a volunteer nonprofit in Seoul, South Korea. We study public blockchain records and official sources, and share in plain words what people need to know to stay safe.</p><div class="act"><a href="#notes">Read our field notes</a><a href="#guide">Safety guide</a></div></div></div></div>
+<section id="notes"><div class="wrap">
+<h2>Field notes</h2>
+<p class="lead">We count public blockchain records ourselves and read official sources. These notes share what can help you.</p>
+<div class="leaf"><a href="lookalike.html"><svg viewBox="0 0 480 320" aria-hidden="true"><use href="#p-lookalike"/></svg><h3>The ends match. The middle does not.</h3><p>Criminals make wallet addresses that copy the first and last letters of a real one. In the records we searched, this trap appeared more than 100,000 times.</p><p class="kind">Our own count</p></a><a href="frozen.html"><svg viewBox="0 0 480 320" aria-hidden="true"><use href="#p-frozen"/></svg><h3>9,358 wallets frozen since June 2023</h3><p>The company behind the USDT coin can freeze wallets tied to crime. We counted every freeze on the Tron blockchain since June 2023.</p><p class="kind">Our own count</p></a><a href="road.html"><svg viewBox="0 0 480 320" aria-hidden="true"><use href="#p-road"/></svg><h3>The road stolen coins take</h3><p>Criminals split the money, move it around and mix it with other money. Every move still leaves a record in the public ledger.</p><p class="kind">From official sources</p></a><a href="exchange.html"><svg viewBox="0 0 480 320" aria-hidden="true"><use href="#p-exchange"/></svg><h3>The profit on the screen is not money</h3><p>Fake exchanges show big profits and then refuse to pay out. If they ask for more money before a withdrawal, stop.</p><p class="kind">From official sources</p></a><a href="recovery.html"><svg viewBox="0 0 480 320" aria-hidden="true"><use href="#p-recovery"/></svg><h3>An offer to get your coins back can be a second scam</h3><p>People who lost crypto are often targeted again. If someone asks for money first, stop there.</p><p class="kind">From official sources</p></a><a href="report.html"><svg viewBox="0 0 480 320" aria-hidden="true"><use href="#p-report"/></svg><h3>Six things to have ready when you report</h3><p>If you have just sent money, call first. Write things down afterwards.</p><p class="kind">From official sources</p></a></div>
+</div></section>
 <section id="guide"><div class="wrap">
 <h2>Five checks before you send crypto</h2>
-<p class="lead">Free for anyone to read and share.</p>
-<ol class="checks">
-<li><h3>Check that the company is registered</h3><p>In South Korea, a company that buys, sells or keeps crypto for customers must report to the <a href="https://www.kofiu.go.kr">Korea Financial Intelligence Unit</a>. Do not leave money with a company that is not on its list.</p></li>
-<li><h3>Stop when someone promises you cannot lose</h3><p>Crypto prices go up and down, so nobody can guarantee your money. If you are pressed to pay in today, be even more careful.</p></li>
-<li><h3>Never share your secret words</h3><p>When you make a wallet you get 12 or 24 recovery words. Anyone who knows them can take everything in it. If a company employee or a police officer asks for them, it is a scam.</p></li>
-<li><h3>Compare the whole address</h3><p>Criminals slip look-alike addresses into your history that match only the first and last few letters. Check every letter, and send a small amount first.</p></li>
-<li><h3>If you have already sent money, report it at once</h3><p>In South Korea, tell the exchange and the police (112) right away. Call 118 about fake websites. The <a href="https://www.fss.or.kr">Financial Supervisory Service</a> also takes reports of investment fraud. Keep the transaction numbers and the chat screens.</p></li>
-</ol>
+<p class="lead">Free for anyone to read, print and share.</p>
+<ol class="checks"><li><h3>Check that the company is registered</h3><p>In South Korea, a company that buys, sells or keeps crypto for customers must register with the authorities. Look for its name on the list of exchanges on the <a href="https://www.kofiu.go.kr">Korea Financial Intelligence Unit</a> website, and do not leave money with a company that is not there. Scammers also copy real names, so check the website address too. <a href="exchange.html">How fake exchanges work</a></p></li><li><h3>Stop when someone promises you cannot lose</h3><p>Crypto prices go up and down, so nobody can guarantee your money. If you are pressed to pay in today, be even more careful.</p></li><li><h3>Never share your recovery words or codes</h3><p>When you make a wallet you get 12 or 24 recovery words. Anyone who knows them can take everything in it. If you only use an exchange, guard your password and one-time codes in the same way. If a company employee or a police officer asks for them, it is a scam.</p></li><li><h3>Compare the whole address</h3><p>Criminals slip look-alike addresses into your history. Send a small amount first, and copy the address again from the original message, not from your history. A test that arrives does not prove that the person is honest. <a href="lookalike.html">How the trap works</a></p></li><li><h3>If you have already sent money, report it at once</h3><p>In South Korea, ask your exchange and your bank to stop the payment, and call the police on 112 or 1394. Since October 2026, people who lose crypto to voice phishing can ask for it to be frozen and refunded. Coins that have already moved on are hard to get back. <a href="report.html">What to have ready when you report</a></p></li></ol>
 </div></section>
 <section id="work"><div class="wrap">
 <h2>Our work</h2>
-<dl class="works">
-<div><dt>Free guidance for the public</dt><dd>We explain in plain words how crypto fraud works and how to avoid it. Everything we publish is free.</dd></div>
-<div><dt>Study of public records</dt><dd>We read public transaction records and public documents to see where money taken by theft and fraud goes.</dd></div>
-<div><dt>Reports to the authorities</dt><dd>We check our findings again and pass them to the agency in charge. We do not publish the names or personal details of private individuals.</dd></div>
-</dl>
+<dl class="works"><div><dt>Free guidance for the public</dt><dd>We explain in plain words how crypto fraud works and how to avoid it. Everything we publish is free.</dd></div><div><dt>Study of public records</dt><dd>We gather public blockchain records with our own programs and read them. Our representative began this before the association was founded. We never access anyone’s account or server.</dd></div><div><dt>What we do not publish</dt><dd>We do not publish names or wallet addresses. If something looks like a crime, our rule is to tell the agency in charge.</dd></div></dl>
 </div></section>
 <section id="rules"><div class="wrap">
 <h2>How we are run</h2>
 <p class="lead">These rules are written in our articles of association.</p>
-<dl class="works">
-<div><dt>Not for profit</dt><dd>Officers are not paid. Income and property are never distributed to members or officers. If we close, what remains goes to the State, a local government or a nonprofit with a similar purpose.</dd></div>
-<div><dt>For everyone</dt><dd>Our work is for society as a whole, not for any particular person or group. We do not discriminate on grounds of sex, age, religion, disability, nationality or place of origin.</dd></div>
-<div><dt>Not political</dt><dd>We do not support or oppose any political party or candidate, and we do not propagate any religion.</dd></div>
-<div><dt>Open accounts</dt><dd>Each year we publish our activity report and accounts on this website after the auditor has reviewed them.</dd></div>
-</dl>
+<dl class="works"><div><dt>Not for profit</dt><dd>Officers are not paid. Income and property are never distributed to members or officers. If we close, what remains goes to the State, a local government or a nonprofit with a similar purpose.</dd></div><div><dt>For everyone</dt><dd>Our work is for society as a whole, not for any particular person or group. We do not discriminate on grounds of sex, age, religion, disability, nationality or place of origin.</dd></div><div><dt>Not political</dt><dd>We do not support or oppose any political party or candidate, and we do not promote any religion.</dd></div><div><dt>Published accounts</dt><dd>We will publish our activity report and accounts on this website every year, after our own auditor has reviewed them.</dd></div></dl>
 </div></section>
 <section id="registry"><div class="wrap">
 <h2>Registration</h2>
-<p class="lead">We applied to the Geumcheon Tax Office for approval on 30 December 2026, and the application is under review. We will add our number here when it is issued.</p>
-<table class="facts">
-<tr><th scope="row">Legal name</th><td>맑은장부 (Clear Ledger)</td></tr>
-<tr><th scope="row">Legal form</th><td>Nonprofit association in South Korea. Application filed for approval as an organization deemed a corporation (Framework Act on National Taxes, Article 13)</td></tr>
-<tr><th scope="row">Founded</th><td>30 December 2026</td></tr>
-<tr><th scope="row">Identification no.</th><td>Under review</td></tr>
-<tr><th scope="row">Representative</th><td>Kim Sun Woo</td></tr>
-<tr><th scope="row">Address</th><td>Unit 1214, 16 Gasan digital 1-ro, Geumcheon-gu, Seoul 08591, South Korea</td></tr>
-</table>
+<p class="lead">We applied to the Geumcheon Tax Office for approval on 30 December 2026, and the application is under review. We will add our tax identification number here when it is issued.</p>
+<table class="facts"><tr><th scope="row">Legal name</th><td>맑은장부 (Malgeunjangbu)</td></tr><tr><th scope="row">English name</th><td>Clear Ledger</td></tr><tr><th scope="row">Legal form</th><td>Unincorporated nonprofit association in South Korea. We have applied for approval as an organization deemed a corporation (Framework Act on National Taxes, Article 13)</td></tr><tr><th scope="row">Founded</th><td>30 December 2026</td></tr><tr><th scope="row">Tax identification number (고유번호)</th><td>Under review</td></tr><tr><th scope="row">Representative</th><td>Kim Sun Woo (김선우)</td></tr><tr><th scope="row">Members and officers</th><td>Five founding members. The representative, two steering members and the auditor serve without pay.</td></tr><tr><th scope="row">Funding</th><td>Members’ dues and donations, as set in our articles (Article 17)</td></tr><tr><th scope="row">Address</th><td>Unit 1214, 16 Gasan digital 1-ro, Geumcheon-gu, Seoul 08591, South Korea</td></tr></table>
 </div></section>
 <section id="contact"><div class="wrap">
 <h2>Contact</h2>
 <p class="mail"><a href="mailto:contact@clearledgerkorea.org">contact@clearledgerkorea.org</a></p>
-<p class="lead">Write to us if you want to join, share our guidance, or ask a question.</p>
+<p class="lead">Write to us if you want to join, share our guidance, or ask a question. We never ask victims for money, and we never ask anyone for recovery words.</p>
 </div></section>
 </main>
 
 <main class="ko" lang="ko">
-<div class="hero"><div class="wrap">
-<p class="plate"><span>맑은장부</span></p>
-<div>
-<h1>코인 범죄에서 시민을 지키는 비영리 단체입니다</h1>
-<p>누구나 볼 수 있는 공개 기록으로 범죄에 쓰인 돈의 흐름을 살펴 관계 기관에 알리고, 피해를 막는 방법을 시민과 나눕니다.</p>
-<div class="act"><a href="#guide-ko">시민 안내 보기</a><a href="#contact-ko">메일 보내기</a></div>
-</div>
-</div></div>
+<div class="hero"><div class="wrap"><p class="plate" lang="ko"><span>맑은장부</span></p><div><h1>코인 범죄에서 시민을 지키는 비영리 단체입니다</h1><p>공개된 블록체인 기록과 공식 자료를 살펴, 코인 사기를 피하는 데 필요한 것을 쉬운 말로 알려 드립니다.</p><div class="act"><a href="#notes-ko">조사 노트 보기</a><a href="#guide-ko">시민 안내</a></div></div></div></div>
+<section id="notes-ko"><div class="wrap">
+<h2>조사 노트</h2>
+<p class="lead">공개된 기록을 직접 세고 공식 자료를 읽어, 시민에게 도움이 될 것을 적습니다.</p>
+<div class="leaf"><a href="lookalike.html"><svg viewBox="0 0 480 320" aria-hidden="true"><use href="#p-lookalike"/></svg><h3>앞뒤 글자만 보면 속습니다</h3><p>진짜 주소와 앞뒤 몇 글자가 똑같은 가짜 지갑 주소가 있습니다. 우리가 살펴본 기록에서만 10만 번 넘게 나왔습니다.</p><p class="kind">직접 집계</p></a><a href="frozen.html"><svg viewBox="0 0 480 320" aria-hidden="true"><use href="#p-frozen"/></svg><h3>2023년 6월부터 동결된 지갑 9,358개</h3><p>테더(USDT)를 만드는 회사는 범죄에 쓰인 지갑을 동결할 수 있습니다. 2023년 6월부터 트론에서 동결된 지갑을 모두 셌습니다.</p><p class="kind">직접 집계</p></a><a href="road.html"><svg viewBox="0 0 480 320" aria-hidden="true"><use href="#p-road"/></svg><h3>훔친 돈이 지나가는 길</h3><p>돈을 잘게 나누고, 이리저리 옮기고, 다른 돈과 섞습니다. 그래도 움직일 때마다 공개 장부에 기록이 남습니다.</p><p class="kind">공식 자료 정리</p></a><a href="exchange.html"><svg viewBox="0 0 480 320" aria-hidden="true"><use href="#p-exchange"/></svg><h3>화면 속 수익은 돈이 아닙니다</h3><p>가짜 거래소는 큰 수익을 보여 주고 출금은 해 주지 않습니다. 출금하려면 돈을 더 내라고 하면 거기서 멈추십시오.</p><p class="kind">공식 자료 정리</p></a><a href="recovery.html"><svg viewBox="0 0 480 320" aria-hidden="true"><use href="#p-recovery"/></svg><h3>찾아 준다는 말도 미끼일 수 있습니다</h3><p>코인을 잃은 사람을 다시 노리는 사기가 있습니다. 먼저 돈을 달라고 하면 거기서 멈추십시오.</p><p class="kind">공식 자료 정리</p></a><a href="report.html"><svg viewBox="0 0 480 320" aria-hidden="true"><use href="#p-report"/></svg><h3>신고할 때 필요한 여섯 가지</h3><p>방금 보냈다면 전화부터 하십시오. 적는 것은 그다음입니다.</p><p class="kind">공식 자료 정리</p></a></div>
+</div></section>
 <section id="guide-ko"><div class="wrap">
 <h2>코인을 보내기 전에 확인할 다섯 가지</h2>
-<p class="lead">누구나 무료로 읽고 나눌 수 있습니다.</p>
-<ol class="checks">
-<li><h3>신고된 회사인지 봅니다</h3><p>우리나라에서 코인을 사고팔아 주는 회사는 <a href="https://www.kofiu.go.kr">금융정보분석원</a>에 신고해야 합니다. 신고 현황에 이름이 없는 곳에는 돈을 맡기지 마십시오.</p></li>
-<li><h3>‘원금 보장’이라는 말이 나오면 멈춥니다</h3><p>값이 오르내리는 코인에 원금 보장은 없습니다. 오늘 안에 넣어야 한다고 재촉하면 더 의심하십시오.</p></li>
-<li><h3>비밀 낱말은 아무에게도 알려 주지 않습니다</h3><p>지갑을 만들 때 받은 열두 개나 스물네 개의 낱말(복구 문구)을 아는 사람은 지갑을 통째로 가져갈 수 있습니다. 직원이나 수사관이라고 해도 묻는다면 사기입니다.</p></li>
-<li><h3>받는 주소를 끝까지 맞춰 봅니다</h3><p>앞뒤 몇 글자만 같은 가짜 주소를 거래 기록에 끼워 넣는 속임수가 있습니다. 처음에는 적은 돈으로 시험해 보십시오.</p></li>
-<li><h3>이미 보냈다면 바로 알립니다</h3><p>보낸 거래소와 경찰(112)에 곧바로 알리십시오. 가짜 사이트는 118, 투자 사기는 <a href="https://www.fss.or.kr">금융감독원</a>의 불법금융신고센터에서도 받습니다. 거래 번호와 대화 화면은 지우지 말고 남겨 두십시오.</p></li>
-</ol>
+<p class="lead">누구나 무료로 읽고, 인쇄하고, 나눌 수 있습니다.</p>
+<ol class="checks"><li><h3>신고된 회사인지 보십시오</h3><p>우리나라에서 코인을 사고팔거나 맡아 주는 회사는 정부에 신고해야 합니다. <a href="https://www.kofiu.go.kr">금융정보분석원</a> 누리집의 ‘가상자산사업자 신고 현황’에 이름이 없는 곳에는 돈을 맡기지 마십시오. 이름만 흉내 낸 가짜도 있으니 인터넷 주소까지 맞춰 보십시오. <a href="exchange.html">가짜 거래소의 수법 보기</a></p></li><li><h3>‘원금 보장’이라는 말이 나오면 멈추십시오</h3><p>값이 오르내리는 코인에 원금 보장은 없습니다. 오늘 안에 넣어야 한다고 재촉하면 더 의심하십시오.</p></li><li><h3>복구 문구와 인증번호는 아무에게도 알려 주지 마십시오</h3><p>지갑을 만들 때 받은 영어 단어 열두 개나 스물네 개(복구 문구)를 아는 사람은 지갑에 든 것을 모두 가져갈 수 있습니다. 거래소만 쓰신다면 비밀번호와 인증번호를 똑같이 지키십시오. 직원이나 수사관이라고 해도 묻는다면 사기입니다.</p></li><li><h3>받는 주소를 끝까지 맞춰 보십시오</h3><p>거래 기록에 닮은 가짜 주소를 끼워 넣는 속임수가 있습니다. 적은 돈을 먼저 보내 보고, 나머지를 보낼 때도 주소는 거래 기록이 아니라 상대가 처음 보내 준 글에서 복사하십시오. 시험으로 보낸 돈이 잘 들어갔다고 상대를 믿어도 된다는 뜻은 아닙니다. <a href="lookalike.html">속이는 방법 보기</a></p></li><li><h3>이미 보냈다면 바로 신고하십시오</h3><p>내가 쓴 거래소와 은행에 지급정지를 요청하고 경찰(112, 1394)에 전화하십시오. 2026년 10월부터는 보이스피싱으로 잃은 코인도 지급정지와 환급을 신청할 수 있습니다. 이미 다른 곳으로 넘어간 코인은 돌려받기 어렵습니다. <a href="report.html">신고할 때 필요한 것 보기</a></p></li></ol>
 </div></section>
 <section id="work-ko"><div class="wrap">
 <h2>하는 일</h2>
-<dl class="works">
-<div><dt>피해 예방 안내</dt><dd>코인 사기에 속지 않는 방법을 쉬운 말로 적어 무료로 나눕니다.</dd></div>
-<div><dt>공개 기록 조사</dt><dd>누구나 볼 수 있는 거래 기록과 공개 문서를 읽어, 훔치거나 속여 빼앗은 돈이 어디로 가는지 살핍니다.</dd></div>
-<div><dt>관계 기관에 알리기</dt><dd>찾은 것은 다시 확인한 뒤 맡은 기관에 알립니다. 개인의 이름이나 신상은 공개하지 않습니다.</dd></div>
-</dl>
+<dl class="works"><div><dt>피해 예방 안내</dt><dd>코인 사기에 속지 않는 방법을 쉬운 말로 적어 무료로 나눕니다.</dd></div><div><dt>공개 기록 조사</dt><dd>누구나 볼 수 있는 블록체인 기록을 프로그램으로 모아 읽습니다. 이 일은 대표가 단체를 세우기 전부터 해 왔습니다. 남의 계정이나 서버에는 들어가지 않습니다.</dd></div><div><dt>올리지 않는 것</dt><dd>사람 이름과 지갑 주소는 올리지 않습니다. 범죄로 보이는 것을 알게 되면 맡은 기관에 알리는 것이 원칙입니다.</dd></div></dl>
 </div></section>
 <section id="rules-ko"><div class="wrap">
 <h2>운영 원칙</h2>
 <p class="lead">모두 회칙에 적어 둔 것입니다.</p>
-<dl class="works">
-<div><dt>이익을 나누지 않습니다</dt><dd>임원은 보수를 받지 않습니다. 수익과 재산을 회원이나 임원에게 나누지 않으며, 단체가 문을 닫으면 남은 재산은 나라나 지방자치단체, 비슷한 일을 하는 비영리 단체에 넘깁니다.</dd></div>
-<div><dt>모두를 위해 일합니다</dt><dd>특정한 사람이나 집단이 아니라 사회 전체를 위해 일합니다. 성별, 나이, 종교, 장애, 국적, 출신 지역으로 차별하지 않습니다.</dd></div>
-<div><dt>정치에 나서지 않습니다</dt><dd>어느 정당이나 후보도 지지하거나 반대하지 않고, 종교를 퍼뜨리지 않습니다.</dd></div>
-<div><dt>살림을 공개합니다</dt><dd>해마다 감사를 거친 사업 보고와 결산을 이곳에 올립니다.</dd></div>
-</dl>
+<dl class="works"><div><dt>이익을 나누지 않습니다</dt><dd>임원은 보수를 받지 않습니다. 수익과 재산을 회원이나 임원에게 나누지 않으며, 단체가 문을 닫으면 남은 재산은 나라나 지방자치단체, 비슷한 일을 하는 비영리 단체에 넘깁니다.</dd></div><div><dt>모두를 위해 일합니다</dt><dd>특정한 사람이나 집단이 아니라 사회 전체를 위해 일합니다. 성별, 나이, 종교, 장애, 국적, 출신 지역으로 차별하지 않습니다.</dd></div><div><dt>정치에 나서지 않습니다</dt><dd>어느 정당이나 후보도 지지하거나 반대하지 않고, 종교를 퍼뜨리지 않습니다.</dd></div><div><dt>살림을 공개합니다</dt><dd>해마다 감사를 거친 사업 보고서와 결산서를 이곳에 올리겠습니다.</dd></div></dl>
 </div></section>
 <section id="registry-ko"><div class="wrap">
 <h2>등록 정보</h2>
 <p class="lead">2026년 12월 30일 금천세무서에 단체 승인을 신청해 심사를 받고 있습니다. 고유번호가 나오면 이곳에 적겠습니다.</p>
-<table class="facts">
-<tr><th scope="row">단체 이름</th><td>맑은장부 (영문 이름 Clear Ledger)</td></tr>
-<tr><th scope="row">단체 종류</th><td>비영리 단체 (「국세기본법」 제13조의 법인으로 보는 단체로 승인 신청)</td></tr>
-<tr><th scope="row">세운 날</th><td>2026년 12월 30일</td></tr>
-<tr><th scope="row">고유번호</th><td>심사 중</td></tr>
-<tr><th scope="row">대표자</th><td>김선우</td></tr>
-<tr><th scope="row">주소</th><td>서울특별시 금천구 가산디지털1로 16, 1214호 (가산동)</td></tr>
-</table>
+<table class="facts"><tr><th scope="row">단체 이름</th><td>맑은장부 (영문 이름 Clear Ledger)</td></tr><tr><th scope="row">단체 종류</th><td>비영리 단체 (「국세기본법」 제13조의 법인으로 보는 단체로 승인 신청)</td></tr><tr><th scope="row">세운 날</th><td>2026년 12월 30일</td></tr><tr><th scope="row">고유번호</th><td>심사 중</td></tr><tr><th scope="row">대표자</th><td>김선우</td></tr><tr><th scope="row">회원과 임원</th><td>창립 회원 다섯 명. 대표, 운영위원 두 명, 감사 한 명이 보수 없이 일합니다.</td></tr><tr><th scope="row">운영비</th><td>회칙에 따라 회비와 기부금으로 꾸립니다(제17조).</td></tr><tr><th scope="row">주소</th><td>서울특별시 금천구 가산디지털1로 16, 1214호 (가산동)</td></tr></table>
 </div></section>
 <section id="contact-ko"><div class="wrap">
 <h2>연락처</h2>
 <p class="mail"><a href="mailto:contact@clearledgerkorea.org">contact@clearledgerkorea.org</a></p>
-<p class="lead">함께하고 싶으신 분, 안내문을 나누고 싶으신 분은 메일로 적어 주십시오.</p>
+<p class="lead">함께하고 싶으신 분, 안내문을 나누고 싶으신 분, 궁금한 것이 있으신 분은 메일을 보내 주십시오. 피해를 본 분께 돈을 달라고 하지 않고, 누구에게도 복구 문구를 묻지 않습니다.</p>
 </div></section>
 </main>
-
 <footer><div class="wrap">
-<div class="en" lang="en"><p>Clear Ledger (맑은장부). Representative: Kim Sun Woo</p><p>Privacy: this website has no member sign-up and uses no visitor tracking tools. We use the emails you send us only to reply, and we delete them if you ask.</p></div>
-<div class="ko" lang="ko"><p>맑은장부, 대표 김선우</p><p>개인정보: 이 누리집은 회원 가입을 받지 않고, 방문자를 추적하는 도구를 쓰지 않습니다. 메일로 보내 주신 내용은 답을 드리는 데만 쓰고, 지워 달라고 하시면 지웁니다.</p></div>
+<div class="en" lang="en"><p>Clear Ledger (맑은장부). Representative: Kim Sun Woo</p><p>Privacy: this website has no user accounts and uses no visitor tracking tools. We use the emails you send us only to reply, and we delete them if you ask.</p></div>
+<div class="ko" lang="ko"><p>맑은장부, 대표 김선우</p><p>개인정보: 이 누리집에는 로그인 기능이 없고, 방문자를 추적하는 도구도 쓰지 않습니다. 메일로 보내 주신 내용은 답을 드리는 데만 쓰고, 지워 달라고 하시면 지웁니다.</p></div>
 </div></footer>
-<script>
-document.getElementById('lang').addEventListener('click',function(){var d=document.documentElement,l=d.getAttribute('data-l')==='en'?'ko':'en';d.lang=l;d.setAttribute('data-l',l);try{localStorage.setItem('lang',l)}catch(e){}scrollTo(0,0)});
-</script>
+<script>document.getElementById('lang').addEventListener('click',function(){var d=document.documentElement,l=d.getAttribute('data-l')==='en'?'ko':'en';d.lang=l;d.setAttribute('data-l',l);try{localStorage.setItem('lang',l)}catch(e){}scrollTo(0,0)});document.addEventListener('click',function(e){var b=e.target.closest('.copy');if(!b)return;var t=b.previousElementSibling.textContent,o=b.textContent,k=function(){b.textContent=b.getAttribute('data-done');setTimeout(function(){b.textContent=o},2000)};if(navigator.clipboard)navigator.clipboard.writeText(t).then(k);else{var r=document.createRange();r.selectNodeContents(b.previousElementSibling);var s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');k()}});</script>
 </body>
 </html>
